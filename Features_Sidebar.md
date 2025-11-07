@@ -1,0 +1,1 @@
+[firstboot](firstboot恢复出厂设置)
